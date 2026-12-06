@@ -17,6 +17,6 @@
     "@secretlint/secretlint-rule-preset-recommend": "^13.0.5",
     "secretlint": "^13.0.5",
     "typescript": "^5.8.3",
-    "wrangler": "^4.110.0"
+    "wrangler": "^4.169.1"
   }
 }
